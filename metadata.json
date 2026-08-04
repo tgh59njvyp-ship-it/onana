@@ -1,0 +1,6 @@
+{
+  "name": "Gmail Smart Cleaner & AI Manager",
+  "description": "Bulk mark emails as read, block unwanted senders, and automatically archive unimportant emails using Gemini AI and Gmail API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
